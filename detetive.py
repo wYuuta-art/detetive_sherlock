@@ -3,7 +3,7 @@ import random
 
 pygame.init()
 
-# ================= CONFIG =================
+#CONFIG
 LARGURA = 900
 ALTURA = 900
 TAM = 75
@@ -18,7 +18,7 @@ PRETO = (0,0,0)
 AZUL = (0,0,255)
 VERDE = (0,200,0)
 
-# ================= MAPA =================
+#MAPA
 mapa = [
 ["sherlock","rua","rua","farmacia","rua","rua","bar","rua","rua","teatro","rua","rua"],
 ["rua","rua","rua","rua","rua","rua","rua","rua","rua","rua","rua","rua"],
@@ -28,15 +28,15 @@ mapa = [
 ["rua","rua","rua","rua","rua","rua","rua","rua","rua","rua","rua","rua"],
 ["rua","barcos","rua","rua","rua","rua","rua","rua","hotel","rua","rua","rua"]
 ]
-# ================= JOGADOR =================
+#JOGADOR
 player_x = 0
 player_y = 0
 movimentos_restantes = 0
 
-# ================= LIVRO =================
+#LIVRO
 livro_pistas = []
 
-# ================= CASO =================
+#CASO
 caso = {
 "assassino":"gerente",
 "arma":"veneno",
@@ -63,7 +63,7 @@ caso = {
 ]
 }
 
-# ================= FUNÇÕES =================
+#FUNÇÕES
 
 def jogar_dado():
     return random.randint(1,6)
@@ -149,7 +149,7 @@ def acusar():
     else:
         print("ERROU!")
 
-# ================= LOOP =================
+#LOOP
 
 rodando = True
 
